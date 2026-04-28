@@ -56,6 +56,7 @@
 | [AI Art Latitude](http://ai-art.latitude.io) | AI Art. | . | :grey_question: |
 | [AI Background Generator by PhotoRoom](http://www.photoroom.com) | Photoroom - Remove Background and Create Product Pictures. | Create product and portrait pictures using only your phone. Remove background, change background and showcase products. | :grey_question: |
 | [AI Picasso](http://aipicasso.studio.site) | AI Picasso. | Create Amazing artwork with Powerful AI! It generates an image from the text you enter, just as you expect using an AI called Stable Diffusion. Let's enjoy making art with AI!. | :grey_question: |
+| [InkDaddy AI](https://inkdaddy.ai/) | Free AI Tattoo Generator - Custom Ideas & Virtual Tattoo Try-On | Generate tattoo ideas and preview tattoos on your body with AI | :white_check_mark: |
 | [AI Wall Decor](http://aiwalldecor.com) | Hydrogen. | Use Stable Diffusion to generate high quality framed art, without lifting a brush. Simply type what you want your painting to look like, generate your art, choose your favorite frame, and ship it. | :grey_question: |
 | [AI2image](http://www.ai2image.com) | Free AI Image Generator - Online Text to Image App - Ai2Image. | Generate the best images online with Free AI Image Generator by AI2image. Use AI to generate high-quality images of any size and style you want!. | :white_check_mark: |
 | [AIGraphics](http://aigraphics.io) | AI Graphics. | Generate Graphics In Seconds Using AI. | :white_check_mark: |
